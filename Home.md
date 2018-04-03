@@ -8,7 +8,11 @@ Just some notes on raspberry pi specifics
 
 `sudo apt install at-spi2-core`
 
+
 `~/.config/autostart $ cat notification.desktop `
+
 `[Desktop Entry] `
+
 `Type=Application`
+
 `Exec=/usr/lib/notification-daemon/notification-daemon`
